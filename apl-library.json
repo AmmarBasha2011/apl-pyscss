@@ -1,20 +1,20 @@
 {
-  "name": "pyscss",
-  "package": "pyScss",
-  "version": "1.0.0",
-  "title": "مكتبة pyscss — مكتبة scss للغة APL للغة APL",
-  "description": "مكتبة scss للغة APL. كلمات عربية للغة APL تلف حزمة scss.",
-  "entry": "pyscss_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyScss"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyscss"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyscss"
+ "name": "pyscss",
+ "package": "pyScss",
+ "version": "1.0.0",
+ "title": "مكتبة pyscss للغة APL",
+ "description": "مكتبة scss للغة APL. كلمات عربية للغة APL تلف حزمة scss.",
+ "entry": "pyscss_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyScss"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyscss"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyscss"
 }
